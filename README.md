@@ -1,0 +1,1 @@
+This is a simple project that aims to get data from API call, clean and format it into a dataframe, and load it into a SQL database
